@@ -1,38 +1,109 @@
-# 💫 About Me:
-Hi 👋, I'm Rohit Kumar Rai<br>A passionate Frontend Developer & AI Enthusiast from India who enjoys building interactive, scalable web applications.<br><br>🚀 Currently working on Next.js projects<br>🌱 Learning DSA in C++ and exploring AI & Data Science<br>💻 Skilled in JavaScript, React, Next.js, Tailwind CSS, Bootstrap, and Node.js<br>🔗 Some of my projects are available on GitHub<br>🔒 Additional work is hosted on GitLab (private repositories)<br>💬 Ask me about Web Development, JavaScript, or Next.js<br>📫 Reach me at rohitkumarrai008@gmail.com
+<h1 align="center">Rohit Kumar Rai</h1>
 
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://www.linkedin.com/in/rohit-kumar-rai-a110042b6/) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:rohitkumarrai008@gmail.com)
+<p align="center">
+  <b>Full Stack Applied AI Engineer &nbsp;·&nbsp; Solo Founder &nbsp;·&nbsp; 2+ Years Shipping Production SaaS</b>
+</p>
 
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=rohitkumarrai7&theme=dark&hide_border=true&include_all_commits=false&count_private=false)
+<p align="center">
+  <a href="https://rohitkumarrai.vercel.app">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=A371F7&center=true&vCenter=true&width=560&lines=I+build+products+that+real+people+pay+for.;AI+agents+%E2%80%A2+SaaS+%E2%80%A2+Chrome+Extensions+(MV3);React+%E2%80%A2+Node.js+%E2%80%A2+Python+%E2%80%A2+LLM+APIs" alt="I build products that real people pay for." />
+  </a>
+</p>
 
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=rohitkumarrai7&theme=dark&hide_border=true&include_all_commits=false&count_private=false&layout=compact)
-
-![](https://nirzak-streak-stats.vercel.app/?user=rohitkumarrai7&theme=dark&hide_border=true)
-
-
-## 💻 Technologies I Know:
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) 
-![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) 
-![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) 
-![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) 
-![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) 
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) 
-![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white) 
-![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) 
-![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) 
-![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) 
-![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) 
-![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white)
-
-## 🏆 GitHub Trophies:
-![](https://github-profile-trophy.vercel.app/?username=rohitkumarrai7&theme=radical&no-frame=false&no-bg=false&margin-w=4)
-
-## 🐍 Contribution Snake:
-![github contribution grid snake animation](https://github.com/rohitkumarrai7/rohitkumarrai7/blob/output/github-contribution-grid-snake.svg)
+<p align="center">
+  <a href="https://rohitkumarrai.vercel.app"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://linkedin.com/in/rohit-kumar-rai-a110042b6"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:rohitkumarrai008@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://gitlab.com/rohitkumarrai008"><img src="https://img.shields.io/badge/GitLab-FC6D26?style=for-the-badge&logo=gitlab&logoColor=white" alt="GitLab" /></a>
+</p>
 
 ---
-[![](https://visitcount.itsvg.in/api?id=rohitkumarrai7&icon=0&color=0)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+## About Me
+
+> **I build products that real people pay for.**
+
+- 🔭 **Currently:** Grinding DSA + GSoC 2027 prep
+- 🚀 **Shipped:** FluxPage (500+ users, 37 paying), Hashtrics (1.2M+ trends/day)
+- 💼 **Previously:** Founding engineer at a workforce analytics startup, OptyMatch, Bridge Healthcare, Obsidian AI
+- 🤖 **AI-powered development:** Claude/Cursor power user — 2-3x shipping speed
+- 📍 **Location:** Jaipur, India · Remote worldwide
+- 📫 **Reach me:** [rohitkumarrai008@gmail.com](mailto:rohitkumarrai008@gmail.com)
+
+## Featured Projects
+
+### [FluxPage](https://fluxpage.com) — AI Resume Tailoring SaaS
+**Live:** [fluxpage.com](https://fluxpage.com) · **Stack:** React, Node, PostgreSQL, GPT-4, Chrome MV3
+- 459 registered users, 37 paying customers at peak
+- 89% ATS match accuracy (industry avg: 62%)
+- 99.5% uptime, 30-second average tailoring time
+- Chrome Extension scrapes LinkedIn/Internshala/Naukri
+
+### [Hashtrics](https://hashtrics.com) — Social Trend Intelligence
+**Live:** [hashtrics.com](https://hashtrics.com) · **Stack:** React, Node, PostgreSQL, Meta/Google Ads APIs
+- 1.2M+ hourly trends tracked across TikTok, LinkedIn, Meta
+- AI ad creative generation with one-click campaign launch
+- Zero-bias attribution pixel eliminating platform double-counting
+
+### [LangGraph Conversational Agent](https://inflx-autostream-agent.streamlit.app)
+**Live:** [inflx-autostream-agent.streamlit.app](https://inflx-autostream-agent.streamlit.app) · **Stack:** Python, LangGraph, OpenAI
+- 90%+ intent classification accuracy
+- Hallucination reduced 15% → &lt;3%
+- 60% API cost reduction via summarization
+
+## Work Experience
+
+| Company | Role | Period |
+|---------|------|--------|
+| Workforce Analytics Startup | Full Stack Applied AI Engineer | Sep 2026 – Dec 2026 |
+| OptyMatch | Full Stack Developer Intern | Sep 2025 – Jun 2026 |
+| Bridge Healthcare | Full Stack Developer Intern | Jun 2025 – Aug 2025 |
+| Obsidian AI | SaaS Developer (Freelance) | May 2024 – Jul 2025 |
+
+## Tech Stack
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=py,js,ts,cpp,react,nextjs,nodejs,express,fastapi,tailwind,postgres,mongodb,redis,supabase,docker,aws,vercel,git&perline=9" alt="Tech stack icons" />
+</p>
+
+| | |
+|---|---|
+| **AI/ML** | OpenAI API, Claude API, LangChain, LangGraph, RAG, Prompt Engineering |
+| **Frontend** | React.js, Next.js, TypeScript, Tailwind CSS |
+| **Backend** | Node.js, Express.js, FastAPI, Python |
+| **Databases** | PostgreSQL, MongoDB, Redis, pgvector |
+| **DevOps** | Docker, AWS, Vercel, Railway |
+| **Tools** | Stripe, Chrome Extension MV3, n8n, FFMPEG, WebSocket |
+
+## GitHub Stats
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/rohitkumarrai7/rohitkumarrai7/output/stats-dark.svg" />
+    <img src="https://raw.githubusercontent.com/rohitkumarrai7/rohitkumarrai7/output/stats-light.svg" alt="GitHub stats" height="190" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/rohitkumarrai7/rohitkumarrai7/output/languages-dark.svg" />
+    <img src="https://raw.githubusercontent.com/rohitkumarrai7/rohitkumarrai7/output/languages-light.svg" alt="Most used languages" height="190" />
+  </picture>
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/rohitkumarrai7/rohitkumarrai7/output/streak-dark.svg" />
+    <img src="https://raw.githubusercontent.com/rohitkumarrai7/rohitkumarrai7/output/streak-light.svg" alt="Contribution streak" />
+  </picture>
+</p>
+
+## Contribution Snake
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/rohitkumarrai7/rohitkumarrai7/output/snake-dark.svg" />
+    <img src="https://raw.githubusercontent.com/rohitkumarrai7/rohitkumarrai7/output/snake-light.svg" alt="Snake eating my contribution graph" />
+  </picture>
+</p>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=rohitkumarrai7&style=flat-square&color=8250df&label=Profile+views" alt="Profile views" />
+</p>
