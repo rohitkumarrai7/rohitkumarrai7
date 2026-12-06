@@ -23,8 +23,8 @@
 
 > **I build products that real people pay for.**
 
-- 🔭 **Currently:** Grinding DSA + GSoC 2027 prep
-- 🚀 **Shipped:** FluxPage (500+ users, 37 paying), Hashtrics (1.2M+ trends/day)
+- 🔭 **Currently:** Grinding DSA + building FluxPage
+- 🚀 **Shipped:** FluxPage (500+ users, 37 paying), Hashtrics (1.2M+ trends tracked hourly)
 - 💼 **Previously:** Founding engineer at a workforce analytics startup, OptyMatch, Bridge Healthcare, Obsidian AI
 - 🤖 **AI-powered development:** Claude/Cursor power user — 2-3x shipping speed
 - 📍 **Location:** Jaipur, India · Remote worldwide
@@ -39,11 +39,12 @@
 - 99.5% uptime, 30-second average tailoring time
 - Chrome Extension scrapes LinkedIn/Internshala/Naukri
 
-### [Hashtrics](https://hashtrics.com) — Social Trend Intelligence
-**Live:** [hashtrics.com](https://hashtrics.com) · **Stack:** React, Node, PostgreSQL, Meta/Google Ads APIs
-- 1.2M+ hourly trends tracked across TikTok, LinkedIn, Meta
-- AI ad creative generation with one-click campaign launch
-- Zero-bias attribution pixel eliminating platform double-counting
+### [Hashtrics](https://www.hashtrics.com) — Social Trend Intelligence & Ad Attribution
+**Live:** [hashtrics.com](https://www.hashtrics.com) · **Stack:** React, Node, PostgreSQL, Meta/Google Ads APIs, OAuth
+- 1.2M+ trends tracked hourly, with real-time velocity heatmaps across TikTok and LinkedIn
+- Trend to live ad in 60 seconds: AI generates platform-ready 1080×1080 ad variants in the brand's colours and fonts, then launches them to Meta and Google in one click via OAuth
+- Zero-bias first-party pixel plus server-side tracking, with first, last and linear multi-touch attribution that removes Meta/Google double-counting to show true ROAS
+- Freemium SaaS with Free, Growth and Agency plans, including white-label client reports
 
 ### [LangGraph Conversational Agent](https://inflx-autostream-agent.streamlit.app)
 **Live:** [inflx-autostream-agent.streamlit.app](https://inflx-autostream-agent.streamlit.app) · **Stack:** Python, LangGraph, OpenAI
