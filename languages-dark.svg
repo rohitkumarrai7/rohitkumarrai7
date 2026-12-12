@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="395" height="200" viewBox="0 0 395 200" role="img" aria-label="Most Used Languages">
+  <style>
+    text { font-family: -apple-system, "Segoe UI", Helvetica, Arial, sans-serif; }
+  </style>
+  <rect x="0.5" y="0.5" width="394" height="199" rx="10" fill="#0d1117" stroke="#30363d"/>
+  <text x="24" y="36" font-size="17" font-weight="600" fill="#58a6ff">Most Used Languages</text>
+  <clipPath id="bar"><rect x="24" y="56" width="347" height="10" rx="5"/></clipPath>
+  <rect x="24" y="56" width="347" height="10" rx="5" fill="#21262d"/>
+  <g clip-path="url(#bar)"><rect x="24.00" y="56" width="215.04" height="10" fill="#3178c6"/><rect x="239.04" y="56" width="60.50" height="10" fill="#3572A5"/><rect x="299.54" y="56" width="37.65" height="10" fill="#e34c26"/><rect x="337.19" y="56" width="19.53" height="10" fill="#f1e05a"/><rect x="356.72" y="56" width="12.42" height="10" fill="#663399"/><rect x="369.15" y="56" width="2.00" height="10" fill="#336790"/><rect x="371.15" y="56" width="2.00" height="10" fill="#89e051"/><rect x="373.15" y="56" width="2.00" height="10" fill="#384d54"/></g>
+  <g>
+    <circle cx="29" cy="92" r="5" fill="#3178c6"/>
+    <text x="40" y="96" font-size="13" fill="#c9d1d9">TypeScript <tspan fill="#8b949e">62.0%</tspan></text>
+  </g>
+  <g>
+    <circle cx="210" cy="92" r="5" fill="#3572A5"/>
+    <text x="221" y="96" font-size="13" fill="#c9d1d9">Python <tspan fill="#8b949e">17.4%</tspan></text>
+  </g>
+  <g>
+    <circle cx="29" cy="118" r="5" fill="#e34c26"/>
+    <text x="40" y="122" font-size="13" fill="#c9d1d9">HTML <tspan fill="#8b949e">10.9%</tspan></text>
+  </g>
+  <g>
+    <circle cx="210" cy="118" r="5" fill="#f1e05a"/>
+    <text x="221" y="122" font-size="13" fill="#c9d1d9">JavaScript <tspan fill="#8b949e">5.6%</tspan></text>
+  </g>
+  <g>
+    <circle cx="29" cy="144" r="5" fill="#663399"/>
+    <text x="40" y="148" font-size="13" fill="#c9d1d9">CSS <tspan fill="#8b949e">3.6%</tspan></text>
+  </g>
+  <g>
+    <circle cx="210" cy="144" r="5" fill="#336790"/>
+    <text x="221" y="148" font-size="13" fill="#c9d1d9">PLpgSQL <tspan fill="#8b949e">0.3%</tspan></text>
+  </g>
+  <g>
+    <circle cx="29" cy="170" r="5" fill="#89e051"/>
+    <text x="40" y="174" font-size="13" fill="#c9d1d9">Shell <tspan fill="#8b949e">0.1%</tspan></text>
+  </g>
+  <g>
+    <circle cx="210" cy="170" r="5" fill="#384d54"/>
+    <text x="221" y="174" font-size="13" fill="#c9d1d9">Dockerfile <tspan fill="#8b949e">0.1%</tspan></text>
+  </g>
+</svg>

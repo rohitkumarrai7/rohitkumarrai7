@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="495" height="225" viewBox="0 0 495 225" role="img" aria-label="Contribution Streak">
+  <style>
+    text { font-family: -apple-system, "Segoe UI", Helvetica, Arial, sans-serif; }
+  </style>
+  <rect x="0.5" y="0.5" width="494" height="224" rx="10" fill="#ffffff" stroke="#d0d7de"/>
+  <text x="24" y="36" font-size="17" font-weight="600" fill="#0969da">Contribution Streak</text>
+  <line x1="166" y1="70" x2="166" y2="205" stroke="#d0d7de"/>
+  <line x1="329" y1="70" x2="329" y2="205" stroke="#d0d7de"/>
+  <g>
+    
+    <text x="85" y="112" font-size="26" font-weight="700" fill="#1f2328" text-anchor="middle">534</text>
+    <text x="85" y="182" font-size="14" font-weight="600" fill="#1f2328" text-anchor="middle">Total Contributions</text>
+    <text x="85" y="202" font-size="12" fill="#57606a" text-anchor="middle">2024 – Present</text>
+  </g>
+  <g>
+    <circle cx="247" cy="108" r="44" fill="none" stroke="#8250df" stroke-width="5"/>
+    <text x="247" y="117" font-size="28" font-weight="700" fill="#8250df" text-anchor="middle">2</text>
+    <text x="247" y="182" font-size="14" font-weight="600" fill="#1f2328" text-anchor="middle">Current Streak</text>
+    <text x="247" y="202" font-size="12" fill="#57606a" text-anchor="middle">days</text>
+  </g>
+  <g>
+    
+    <text x="410" y="112" font-size="26" font-weight="700" fill="#1f2328" text-anchor="middle">10</text>
+    <text x="410" y="182" font-size="14" font-weight="600" fill="#1f2328" text-anchor="middle">Longest Streak</text>
+    <text x="410" y="202" font-size="12" fill="#57606a" text-anchor="middle">ended May 27, 2026</text>
+  </g>
+</svg>
